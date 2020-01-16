@@ -10,4 +10,7 @@ This page lists other online resources related to ideas in deep declarative netw
 ## Tutorials:
 * [Implicit Functions in PyTorch](https://github.com/t-vi/pytorch-tvmisc/blob/master/misc/Implicit_Functions_Pytorch.ipynb) ([Thomas Viehmann](https://lernapparat.de/tv)): a tutorial on implementing implicit functions as a PyTorch layer.
 
+## Workshops:
+* [CVPR 2020 Workshop on Deep Declarative Networks](http://cvpr2020.deepdeclarativenetworks.com) to be held June 2020 in Seattle, Washington.
+
 ## Books:
