@@ -5,7 +5,8 @@ This page lists other online resources related to ideas in deep declarative netw
 ## Code:
 * [OptNet](https://github.com/locuslab/optnet) ([Brandon Amos](http://bamos.github.io/) and [J. Zico Kolter](http://zicokolter.com/)): enables the use of quadratic programs as layers of an end-to-end deep network [[pdf](http://arxiv.org/abs/1703.00443)]
 * [Kornia](https://arraiyopensource.github.io/) (Riba et al.): open source differentiable computer vision library for PyTorch [[github](https://github.com/arraiyopensource/kornia)]
-* [CVXPyLayers](https://github.com/cvxgrp/cvxpylayers) (Agrawal, Amos, Barrett, Boyd, Diamond and Kotler): Differentiable Convex Optimization Layers
+* [CVXPyLayers](https://github.com/cvxgrp/cvxpylayers) (Agrawal, Amos, Barrett, Boyd, Diamond and Kotler): differentiable convex optimization layers
+* [Differentiation of Blackbox Combinatorial Solvers](https://github.com/martius-lab/blackbox-backprop) (Vlastelica, Paulus, et al.): torch modules that wrap blackbox combinatorial solvers [[pdf](https://arxiv.org/pdf/1912.02175.pdf)]
 
 ## Online Tutorials:
 * [DDN Tutorials](https://nbviewer.jupyter.org/github/anucvml/ddn/tree/master/tutorials/): tutorials from the deep declarative networks github repository.
