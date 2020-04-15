@@ -1,6 +1,6 @@
 # Resources
 
-This page lists other online resources related to ideas in deep declarative networks and implicit differentiation. Email us if you know of other resources that should be listed here.
+This page lists other online resources related to ideas in deep declarative networks, implicit differentiation and differentiable optimization problems. Email us if you know of other resources that should be listed here.
 
 ## Code:
 * [OptNet](https://github.com/locuslab/optnet) ([Brandon Amos](http://bamos.github.io/) and [J. Zico Kolter](http://zicokolter.com/)): enables the use of quadratic programs as layers of an end-to-end deep network [[pdf](http://arxiv.org/abs/1703.00443)]
