@@ -15,8 +15,9 @@ This page lists other online resources related to ideas in deep declarative netw
 * [CvxPyLayers](https://locuslab.github.io/2019-10-28-cvxpylayers/): differentiable convex optimization layers.
 
 ## Workshops and Tutorials:
-* [CVPR 2020 Workshop on Deep Declarative Networks](http://cvpr2020.deepdeclarativenetworks.com) to be held June 2020 in Seattle, Washington.
+* [CVPR 2020 Workshop on Deep Declarative Networks](http://cvpr2020.deepdeclarativenetworks.com) held June 2020 in Seattle, Washington.
   * talks from the workshop are available on this [YouTube playlist](https://www.youtube.com/playlist?list=PLD-7XrNHCcFJCxYrZQRYsTvv3mTogWiiI).
-* [ECCV 2020 Tutorial on DDNs and Differentiable Optimization](http://eccv2020.deepdeclarativenetworks.com) to be held August 2020 in Glasgow, Scotland. 
+* [ECCV 2020 Tutorial on DDNs and Differentiable Optimization](http://eccv2020.deepdeclarativenetworks.com) held August 2020 in Glasgow, Scotland.
+* [NeurIPS 2020 Tutorial: There and Back Again: A Tale of Slopes and Expectations](https://nips.cc/virtual/2020/public/tutorial_880c6de112a048b0fc4ddb0a8b513e17.html) by Marc Deisenroth and Cheng Soon Ong held December 2020, Virtual.
 
 ## Books:
