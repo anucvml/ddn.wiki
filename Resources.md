@@ -19,5 +19,6 @@ This page lists other online resources related to ideas in deep declarative netw
   * talks from the workshop are available on this [YouTube playlist](https://www.youtube.com/playlist?list=PLD-7XrNHCcFJCxYrZQRYsTvv3mTogWiiI).
 * [ECCV 2020 Tutorial on DDNs and Differentiable Optimization](http://eccv2020.deepdeclarativenetworks.com) held August 2020 in Glasgow, Scotland.
 * [NeurIPS 2020 Tutorial: There and Back Again: A Tale of Slopes and Expectations](https://nips.cc/virtual/2020/public/tutorial_880c6de112a048b0fc4ddb0a8b513e17.html) by Marc Deisenroth and Cheng Soon Ong held December 2020, Virtual.
+* [NeurIPS 2020 Tutorial: Deep Implicit Layers](https://implicit-layers-tutorial.org/) by Zico Kolter, David Duvenaud and Matt Johnson held December 2020, Virtual.
 
 ## Books:
