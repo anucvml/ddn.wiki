@@ -18,7 +18,11 @@ This page lists other online resources related to ideas in deep declarative netw
 * [CVPR 2020 Workshop on Deep Declarative Networks](http://cvpr2020.deepdeclarativenetworks.com) held June 2020 in Seattle, Washington.
   * talks from the workshop are available on this [YouTube playlist](https://www.youtube.com/playlist?list=PLD-7XrNHCcFJCxYrZQRYsTvv3mTogWiiI).
 * [ECCV 2020 Tutorial on DDNs and Differentiable Optimization](http://eccv2020.deepdeclarativenetworks.com) held August 2020 in Glasgow, Scotland.
-* [NeurIPS 2020 Tutorial: There and Back Again: A Tale of Slopes and Expectations](https://nips.cc/virtual/2020/public/tutorial_880c6de112a048b0fc4ddb0a8b513e17.html) by Marc Deisenroth and Cheng Soon Ong held December 2020, Virtual.
-* [NeurIPS 2020 Tutorial: Deep Implicit Layers](https://implicit-layers-tutorial.org/) by Zico Kolter, David Duvenaud and Matt Johnson held December 2020, Virtual.
+* [NeurIPS 2020 Tutorial: There and Back Again: A Tale of Slopes and Expectations](https://nips.cc/virtual/2020/public/tutorial_880c6de112a048b0fc4ddb0a8b513e17.html) by Marc Deisenroth and Cheng Soon Ong held December 2020, held virtually.
+* [NeurIPS 2020 Tutorial: Deep Implicit Layers](https://implicit-layers-tutorial.org/) by Zico Kolter, David Duvenaud and Matt Johnson held December 2020, held virtually.
 
 ## Books:
+* A. L. Dontchev and R. T. Rockafellar. [Implicit Functions and Solution Mappings: A View from Variational Analysis](https://www.springer.com/gp/book/9781493910366). Springer-Verlag, 2014.
+* S. G. Krantz and H. R. Parks. [The Implicit Function Theorem: History, Theory, and Applications](https://www.springer.com/gp/book/9781461459804). Springer, 2013.
+* D. P. Bertsekas. [Nonlinear Programming](http://www.athenasc.com/nonlinbook.html). Athena Scientific, 2004.
+* S. P. Boyd and L. Vandenberghe. [Convex Optimization](https://web.stanford.edu/~boyd/cvxbook/). Cambridge, 2004.
