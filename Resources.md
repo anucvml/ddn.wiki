@@ -8,6 +8,7 @@ This page lists other online resources related to ideas in deep declarative netw
 * [CVXPyLayers](https://github.com/cvxgrp/cvxpylayers) (Agrawal, Amos, Barrett, Boyd, Diamond and Kotler): differentiable convex optimization layers
 * [Differentiation of Blackbox Combinatorial Solvers](https://github.com/martius-lab/blackbox-backprop) (Vlastelica, Paulus, et al.): torch modules that wrap blackbox combinatorial solvers [[pdf](https://arxiv.org/pdf/1912.02175.pdf)]
 * [Deep Equilibrium Models](https://github.com/locuslab/deq): code for the deep equilibrium (DEQ) model, an implicit-depth architecture proposed in the paper Deep Equilibrium Models by Shaojie Bai, J. Zico Kolter and Vladlen Koltun
+* [pytorCH OPtimize](https://github.com/openopt/chop) (Negiar and Pedregosa): a library for continuous and constrained optimization built on PyTorch
 
 ## Online Tutorials:
 * [DDN Tutorials](https://nbviewer.jupyter.org/github/anucvml/ddn/tree/master/tutorials/): tutorials from the deep declarative networks github repository.
