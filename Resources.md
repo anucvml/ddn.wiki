@@ -10,6 +10,7 @@ This page lists other online resources related to ideas in deep declarative netw
 * [Deep Equilibrium Models](https://github.com/locuslab/deq): code for the deep equilibrium (DEQ) model, an implicit-depth architecture proposed in the paper Deep Equilibrium Models by Shaojie Bai, J. Zico Kolter and Vladlen Koltun
 * [pytorCH OPtimize](https://github.com/openopt/chop) (Negiar and Pedregosa): a library for continuous and constrained optimization built on PyTorch
 * [BPnPNet](https://github.com/dylan-campbell/bpnpnet) (Campbell et al.): codebase for solving the blind perspective-n-point problem end-to-end with robust differentiable geometric optimization [pdf](https://arxiv.org/abs/2007.14628)
+* [jaxOpt](https://github.com/google/jaxopt) (Blondel et al.): Hardware accelerated (GPU/TPU), batchable and differentiable optimizers in JAX.
 
 ## Online Tutorials:
 * [DDN Tutorials](https://nbviewer.jupyter.org/github/anucvml/ddn/tree/master/tutorials/): tutorials from the deep declarative networks github repository.
