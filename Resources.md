@@ -11,6 +11,7 @@ This page lists other online resources related to ideas in deep declarative netw
 * [pytorCH OPtimize](https://github.com/openopt/chop) (Negiar and Pedregosa): a library for continuous and constrained optimization built on PyTorch
 * [BPnPNet](https://github.com/dylan-campbell/bpnpnet) (Campbell et al.): codebase for solving the blind perspective-n-point problem end-to-end with robust differentiable geometric optimization [pdf](https://arxiv.org/abs/2007.14628)
 * [jaxOpt](https://github.com/google/jaxopt) (Blondel et al.): Hardware accelerated (GPU/TPU), batchable and differentiable optimizers in JAX.
+* [Betty](https://github.com/leopard-ai/betty) (Choe et al.): An automatic differentiation library for generalized meta-learning and multilevel optimization.
 
 ## Online Tutorials:
 * [DDN Tutorials](https://nbviewer.jupyter.org/github/anucvml/ddn/tree/master/tutorials/): tutorials from the deep declarative networks github repository.
