@@ -17,6 +17,7 @@ This page lists other online resources related to ideas in deep declarative netw
 * [DDN Tutorials](https://nbviewer.jupyter.org/github/anucvml/ddn/tree/master/tutorials/): tutorials from the deep declarative networks github repository.
 * [Implicit Functions in PyTorch](https://github.com/t-vi/pytorch-tvmisc/blob/master/misc/Implicit_Functions_Pytorch.ipynb) ([Thomas Viehmann](https://lernapparat.de/tv)): a tutorial on implementing implicit functions as a PyTorch layer.
 * [CvxPyLayers](https://locuslab.github.io/2019-10-28-cvxpylayers/): differentiable convex optimization layers.
+* [Theseus](https://sites.google.com/view/theseus-ai): a library for differentiable nonlinear optimization.
 
 ## Workshops and Tutorials:
 * [CVPR 2020 Workshop on Deep Declarative Networks](http://cvpr2020.deepdeclarativenetworks.com) held June 2020 in Seattle, Washington.
