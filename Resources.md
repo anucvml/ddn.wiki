@@ -12,12 +12,12 @@ This page lists other online resources related to ideas in deep declarative netw
 * [BPnPNet](https://github.com/dylan-campbell/bpnpnet) (Campbell et al.): codebase for solving the blind perspective-n-point problem end-to-end with robust differentiable geometric optimization [pdf](https://arxiv.org/abs/2007.14628)
 * [jaxOpt](https://github.com/google/jaxopt) (Blondel et al.): Hardware accelerated (GPU/TPU), batchable and differentiable optimizers in JAX.
 * [Betty](https://github.com/leopard-ai/betty) (Choe et al.): An automatic differentiation library for generalized meta-learning and multilevel optimization.
+* [Theseus](https://sites.google.com/view/theseus-ai) (Pineda et al.): A library for differentiable nonlinear optimization.
 
 ## Online Tutorials:
 * [DDN Tutorials](https://nbviewer.jupyter.org/github/anucvml/ddn/tree/master/tutorials/): tutorials from the deep declarative networks github repository.
 * [Implicit Functions in PyTorch](https://github.com/t-vi/pytorch-tvmisc/blob/master/misc/Implicit_Functions_Pytorch.ipynb) ([Thomas Viehmann](https://lernapparat.de/tv)): a tutorial on implementing implicit functions as a PyTorch layer.
 * [CvxPyLayers](https://locuslab.github.io/2019-10-28-cvxpylayers/): differentiable convex optimization layers.
-* [Theseus](https://sites.google.com/view/theseus-ai): a library for differentiable nonlinear optimization.
 
 ## Workshops and Tutorials:
 * [CVPR 2020 Workshop on Deep Declarative Networks](http://cvpr2020.deepdeclarativenetworks.com) held June 2020 in Seattle, Washington.
