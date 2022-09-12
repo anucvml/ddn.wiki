@@ -13,6 +13,8 @@ This page lists other online resources related to ideas in deep declarative netw
 * [jaxOpt](https://github.com/google/jaxopt) (Blondel et al.): Hardware accelerated (GPU/TPU), batchable and differentiable optimizers in JAX.
 * [Betty](https://github.com/leopard-ai/betty) (Choe et al.): An automatic differentiation library for generalized meta-learning and multilevel optimization.
 * [Theseus](https://sites.google.com/view/theseus-ai) (Pineda et al.): A library for differentiable nonlinear optimization.
+* [DiffSort](https://github.com/Felix-Petersen/diffsort) (Petersen et al.): Differentiable sorting networks.
+* [Difftopk](https://github.com/Felix-Petersen/difftopk) (Petersen et al.): Differentiable top-k classification learning.
 
 ## Online Tutorials:
 * [DDN Tutorials](https://nbviewer.jupyter.org/github/anucvml/ddn/tree/master/tutorials/): tutorials from the deep declarative networks github repository.
