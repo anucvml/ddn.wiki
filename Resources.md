@@ -16,7 +16,7 @@ This page lists other online resources related to ideas in deep declarative netw
 * [DiffSort](https://github.com/Felix-Petersen/diffsort) (Petersen et al.): Differentiable sorting networks.
 * [Difftopk](https://github.com/Felix-Petersen/difftopk) (Petersen et al.): Differentiable top-k classification learning.
 
-## Online Tutorials:
+## Online Tutorials and Lectures:
 * [DDN Tutorials](https://nbviewer.jupyter.org/github/anucvml/ddn/tree/master/tutorials/): tutorials from the deep declarative networks github repository.
 * [ISAAC Lecture Notes (Stephen Gould)](https://users.cecs.anu.edu.au/~sgould/papers/isaac22-lecture-notes.pdf): lecture [notes](https://users.cecs.anu.edu.au/~sgould/papers/isaac22-lecture-notes.pdf) and [slides](https://users.cecs.anu.edu.au/~sgould/papers/isaac22-slides.pdf) on differentiable optimisation and deep learning from the [ISAAC 2022](https://www.monash.edu/it/events/2022/isaac) summer school.
 * [Implicit Functions in PyTorch](https://github.com/t-vi/pytorch-tvmisc/blob/master/misc/Implicit_Functions_Pytorch.ipynb) ([Thomas Viehmann](https://lernapparat.de/tv)): a tutorial on implementing implicit functions as a PyTorch layer.
